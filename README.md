@@ -89,6 +89,17 @@ A procedure is communicated to mein.berlin when **ALL** of the following conditi
 - Supported resolution restrictions: 300x500px
 - Format validation through base64 encoding
 
+### Field Limits
+
+Character limits in the basic settings of a procedure while the addon is loaded. They are enforced in the frontend only.
+
+| Field | Limit | Set by |
+|---|---|---|
+| Public procedure name ("Verfahrensname") | 120 characters | core (200 without the addon) |
+| Public procedure description ("Öffentliche Verfahrensbeschreibung") | 10,000 characters; mein.berlin.de displays only the first 250 | core; the addon provides the help text `text.procedure.description.wizard.interface` naming the 250 character display limit |
+| Pictogram copyright ("Urheberrecht des Bildes") | 120 characters | addon |
+| Pictogram alt text ("Alternativtext des Bildes") | 80 characters | addon |
+
 ## API Integration Flow
 
 ### Initial Creation
