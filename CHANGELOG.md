@@ -1,6 +1,7 @@
 # CHANGELOG
 
 ## UNRELEASED
+## v0.38 (2026-12-08)
 - Add the help text for the public procedure description in the basic settings (`text.procedure.description.wizard.interface`), naming the 250 character limit on mein.berlin.de (BEAA2-48)
 
 ## v0.37 (2026-11-12)
