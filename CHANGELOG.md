@@ -1,6 +1,7 @@
 # CHANGELOG
 
 ## UNRELEASED
+- Add the help text for the public procedure description in the basic settings (`text.procedure.description.wizard.interface`), naming the 250 character limit on mein.berlin.de (BEAA2-48)
 
 ## v0.37 (2026-11-12)
 - Fix the organisation dropdown in "Organisation verwalten" and the district select in the basic settings of a procedure showing another district than the saved one after a reload: the selects are built only when their data and the districts are loaded, and the selected value is passed to the select directly; every organisation select has its own id (BEAA2-47)
