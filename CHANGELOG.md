@@ -1,6 +1,7 @@
 # CHANGELOG
 
 ## UNRELEASED
+## v0.39 (2026-12-08)
 - Document the character limits of the procedure fields in the README (BEAA2-48)
 
 ## v0.38 (2026-12-08)
